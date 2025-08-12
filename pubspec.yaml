@@ -1,0 +1,31 @@
+name: ble2208_plugin
+description: 2208ASdk
+version: 1.0.0
+author: Reader <514530236@qq.com>
+homepage: https://gitee.com/DSRheart/blesdk2208_plugin.git
+
+environment:
+  sdk: '>=2.12.0 <3.0.0'
+  flutter: ">=2.5.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  plugin_platform_interface: ^2.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+
+flutter:
+
+  plugin:
+    platforms:
+      android:
+        package: com.jstyle.blesdk2025.ble2025_plugin
+        pluginClass: Ble2025Plugin
+      ios:
+        pluginClass: Ble2025Plugin
+
